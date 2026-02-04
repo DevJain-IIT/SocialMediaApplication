@@ -1,0 +1,160 @@
+.leftbar {
+  flex-shrink: 0;
+  width: 18rem;
+  height: calc(100vh - 60px);
+  overflow-y: auto;
+  position: sticky;
+  top: 60px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(40px);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.leftbarWrapper {
+  padding: 1.25rem;
+}
+
+.leftbarProfileCard {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(60px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.leftbarProfileCard:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: scale(1.02);
+}
+
+.leftbarProfileImg {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #1877f2;
+  box-shadow: 0 0 15px rgba(14, 165, 233, 0.5);
+}
+
+.leftbarProfileInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.leftbarProfileName {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #f1f5f9;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.leftbarProfileBio {
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+.leftbarDivider {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 1rem 0;
+}
+
+.leftbarNav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.leftbarNavItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.leftbarNavItem:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: scale(1.02);
+}
+
+.leftbarNavItem.active {
+  background: linear-gradient(to right, rgba(24, 119, 242, 0.3), rgba(168, 85, 247, 0.3));
+  border: 1px solid rgba(24, 119, 242, 0.5);
+  box-shadow: 0 0 20px rgba(14, 165, 233, 0.3);
+}
+
+.leftbarNavIcon {
+  color: #cbd5e1;
+  transition: color 0.3s ease;
+}
+
+.leftbarNavItem:hover .leftbarNavIcon,
+.leftbarNavItem.active .leftbarNavIcon {
+  color: #4aa6ff;
+}
+
+.leftbarNavText {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #e2e8f0;
+}
+
+.leftbarLogoutBtn {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  width: 100%;
+  border: none;
+  background: transparent;
+  margin-top: 0.5rem;
+}
+
+.leftbarLogoutBtn:hover {
+  background: rgba(239, 68, 68, 0.2);
+  transform: scale(1.02);
+}
+
+.leftbarLogoutBtn .leftbarNavIcon {
+  color: #f87171;
+}
+
+.leftbarLogoutBtn .leftbarNavText {
+  color: #f87171;
+}
+
+.leftbar::-webkit-scrollbar {
+  width: 0.5rem;
+}
+
+.leftbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.leftbar::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 9999px;
+}
+
+.leftbar::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+@media (max-width: 1024px) {
+  .leftbar {
+    display: none;
+  }
+}

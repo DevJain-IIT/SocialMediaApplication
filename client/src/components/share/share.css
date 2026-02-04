@@ -1,0 +1,203 @@
+.share {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(40px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.5s ease-out;
+}
+
+.shareWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.shareTop {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.shareProfileImg {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #1877f2;
+  box-shadow: 0 0 15px rgba(14, 165, 233, 0.5);
+}
+
+.shareInput {
+  flex: 1;
+  padding: 0.75rem 1.25rem;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(40px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 9999px;
+  color: #ffffff; /* BRIGHT WHITE TEXT - VISIBLE ON DARK BG */
+  outline: none;
+  transition: all 0.3s ease;
+  resize: none;
+}
+
+.shareInput::placeholder {
+  color: #94a3b8;
+}
+
+.shareInput:focus {
+  border-color: rgba(24, 119, 242, 0.5);
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.2);
+}
+
+.shareHr {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.shareBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.shareOptions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.shareOption {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(40px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.shareOption:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: scale(1.05);
+}
+
+.shareIcon {
+  font-size: 1.25rem;
+}
+
+.shareIcon.photo { color: #4ade80; }
+.shareIcon.video { color: #f87171; }
+.shareIcon.tag { color: #60a5fa; }
+.shareIcon.location { color: #facc15; }
+
+.shareOptionText {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #e2e8f0;
+}
+
+.shareButton {
+  padding: 0.5rem 1.5rem;
+  background: linear-gradient(to right, #005fcc, #a855f7);
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.shareButton:hover {
+  background: linear-gradient(to right, #1877f2, #a855f7);
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(24, 119, 242, 0.5);
+}
+
+.shareButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: scale(1);
+}
+
+.shareImgContainer {
+  position: relative;
+  margin-top: 1rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.shareImg {
+  width: 100%;
+  max-height: 24rem;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.shareCancelImg {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(60px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.shareCancelImg:hover {
+  background: rgba(239, 68, 68, 0.2);
+  transform: scale(1.1);
+}
+
+.shareCancelImg svg {
+  color: white;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+@media (max-width: 768px) {
+  .share {
+    padding: 1rem;
+    border-radius: 0.5rem;
+  }
+
+  .shareOptions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .shareOption {
+    padding: 0.375rem 0.75rem;
+  }
+
+  .shareOptionText {
+    display: none;
+  }
+
+  .shareButton {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

@@ -245,14 +245,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 👨‍💻 Author
-
-**Sarthak Vats**
-
-- GitHub: [@sarthakvats](https://github.com/sarthakvats)
-
----
-
 ## 🙏 Acknowledgments
 
 - Material-UI for beautiful icons

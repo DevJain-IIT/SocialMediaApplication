@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🔥 EchoConnect - Next-Generation Social Media Platform
 
 <div align="center">
@@ -284,3 +285,8 @@ If you found this project helpful, please give it a ⭐️!
 [⬆ Back to Top](#-echoconnect---next-generation-social-media-platform)
 
 </div>
+=======
+# SocialMediaApplication
+Designed a user-friendly social media platform with dynamic timeline posts, interactive liking, and commenting features. The platform includes a sidebar for easy access to chats and group interactions, as well as a dedicated section for viewing online friends and user profiles, ensuring a seamless user experience.
+The Live Site link ---> Will Be available Soon
+>>>>>>> 15330033ec1b02b2292b71b938581a09e42d48c8
